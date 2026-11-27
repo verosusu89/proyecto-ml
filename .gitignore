@@ -1,0 +1,15 @@
+# Ignorar archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignorar entornos virtuales
+venv/
+env/
+
+# Ignorar archivos del sistema (Windows/Mac)
+.DS_Store
+Thumbs.db
+
+# (Opcional) Si no quieres subir los datasets por ser muy pesados, descomenta la siguiente línea:
+*.txt
